@@ -1,16 +1,44 @@
-## Hi there 👋
+## H# 👋 Olá, eu sou Deniel Silvestre
 
-<!--
-**musicsloweb-blip/musicsloweb-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Front-End em evolução
+🚀 Focado em criar sites modernos e responsivos
+📚 Sempre aprendendo novas tecnologias
+🎯 Objetivo: me tornar um desenvolvedor profissional
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias que estou aprendendo
+
+* 🌐 HTML
+* 🎨 CSS
+* ⚡ JavaScript
+
+---
+
+## 📂 Meus Projetos
+
+🔹 Site de Cafeteria ☕
+👉 Um projeto simples de site com HTML e CSS
+
+*(em breve mais projetos...)*
+
+---
+
+## 📊 Meu progresso
+
+💪 Evoluindo todos os dias
+📅 Estudando programação constantemente
+🔥 Em busca da primeira oportunidade como dev
+
+---
+
+## 📫 Contato
+
+📧 Email: (denielsilvestre96@gmail.com)
+💼 Em breve LinkedIn
+
+---
+
+## ⚡ Curiosidade
+
+Gosto de tecnologia, aprender coisas novas e construir projetos do zero 🚀
