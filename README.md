@@ -17,7 +17,7 @@
 
 ## 📂 Meus Projetos
 
-🔹 Site de Cafeteria ☕
+🔹 Site de Cafeteria ☕ ver meu site[https://v0.app/chat/cafeteria-com-precos-nPvzGmXQD1]
 👉 Um projeto simples de site com HTML e CSS
 
 *(em breve mais projetos...)*
